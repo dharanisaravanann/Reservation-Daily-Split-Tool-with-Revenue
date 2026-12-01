@@ -6,7 +6,7 @@ Each booking becomes one row per night stayed, and all revenue and fee values ar
 split evenly across those nights. This makes daily revenue, occupancy and fee
 analysis straightforward.
 
-**Live app:** https://booking-revenue-splitter-3kfhkj86cccxnm7gxhqwk8.streamlit.app
+**Live app:** https://reservation-daily-split-tool-with-revenue.streamlit.app
 
 ---
 
